@@ -1,8 +1,8 @@
 # 🐍 Neon Galaxy Snake
 > **Snake Game Deluxe Ultimate Edition** – เกมงูเวอร์ชันอวกาศสุดล้ำ พร้อมเอฟเฟกต์เนียนตา เพลงประกอบ และระบบเมนูครบครัน!
 
-![screenshot](assets/screenshot-main-menu.png)
-
+![screenshot](screenshot-2.png)
+![screenshot](screenshot-1.png)
 
 ---
 
@@ -31,3 +31,4 @@ cd neon-galaxy-snake
 | **ENTER**          | เริ่มเกมจากเมนู          |
 | **ESC**            | ออกจากเกม            |
 "# snake-game" 
+##### เพิ่มปุ่ม  w,a,s,d ในการควบคุมทิศทาง
